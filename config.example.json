@@ -1,0 +1,142 @@
+{
+  "api": {
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "gemini_api_key": "",
+    "model": "gemini-3.8-flash",
+    "note": "No Gemini 5 exists as of Dec 2026 \u2014 latest is Gemini 3.8 Flash / Gemini 3 Pro. This game does not need an API key; the block is here only so it matches the other Xgo products."
+  },
+  "difficulty": {
+    "easy": {
+      "lives": 5,
+      "robot_damage": 8,
+      "robot_speed": "slow",
+      "shot_gap_ms": 2600
+    },
+    "hard": {
+      "lives": 2,
+      "robot_damage": 14,
+      "robot_speed": "fast",
+      "shot_gap_ms": 1500
+    },
+    "normal": {
+      "lives": 3,
+      "robot_damage": 10,
+      "robot_speed": "medium",
+      "shot_gap_ms": 2000
+    }
+  },
+  "game": {
+    "ai_engine": "v1.8.1: WHOLE NEW AI BUILD \u2014 utility brain, NOT the old state machine. Memory (last seen, noise, fear, trust, morale), goals scored by utility (hunt/flank/distract/investigate/guard/protect/regroup/retreat/surrender), squads share knowledge and retreat together, civilians remember help/hurt and warn each other, traffic/world on the same brain; simple AI, not a real AAA AI. See AI_ENGINE.md",
+    "ammo": 12,
+    "weapons": [
+      {
+        "id": "pistol",
+        "name": "Pistol",
+        "mag": 12,
+        "dmg": 1,
+        "range": 8,
+        "fire_ms": 180,
+        "reload_ms": 700,
+        "auto": false
+      },
+      {
+        "id": "shotgun",
+        "name": "Shotgun",
+        "mag": 6,
+        "dmg": 3,
+        "range": 5,
+        "fire_ms": 800,
+        "reload_ms": 1400,
+        "auto": false,
+        "spread": true
+      },
+      {
+        "id": "semi",
+        "name": "Semi-Automatic",
+        "mag": 15,
+        "dmg": 2,
+        "range": 11,
+        "fire_ms": 320,
+        "reload_ms": 900,
+        "auto": false
+      },
+      {
+        "id": "machine",
+        "name": "Machine Gun",
+        "mag": 30,
+        "dmg": 1,
+        "range": 9,
+        "fire_ms": 95,
+        "reload_ms": 1300,
+        "auto": true
+      },
+      {
+        "id": "lmg",
+        "name": "LMG",
+        "mag": 60,
+        "dmg": 2,
+        "range": 10,
+        "fire_ms": 110,
+        "reload_ms": 2600,
+        "auto": true,
+        "slow_while_firing": true
+      }
+    ],
+    "bonus_points": 10,
+    "lives": {
+      "easy": 5,
+      "hard": 2,
+      "normal": 3
+    },
+    "map": "28x28 Neo-Outback City",
+    "max_wave": 5,
+    "missions": [
+      "Reach the hideout (+100)",
+      "Tag 10 robot outlaws (+100)",
+      "Rescue the trapped civilian robot (+150)",
+      "Defend the hideout (+150)",
+      "Escape in the vehicle (+200)"
+    ],
+    "modes": [
+      "story",
+      "freeroam",
+      "waves"
+    ],
+    "realism": "v1.8.1: one-screen play (HUD top, D-pad bottom-left, FIRE/AIM bottom-right, no scroll), realistic shading (textured walls, dust floor, sky clouds, light levels, armour highlights, iron sights), Season 1 menu banner carousel + UPDATE NOW, Brain Interface readiness (simulated BCI, voice, dwell, single-switch, Bluetooth/Serial hooks \u2014 NO real BCI/Neuralink, see BRAIN_INTERFACE.md); v1.8.0 bigger 28x28 world, day/night, dust storm, 5 missions, multiplayer",
+    "resolution": "1920x1080 (1080p, scaled to fit)",
+    "robot_points": 20,
+    "sound": "realistic Web Audio: gun fire, reload clicks, footsteps, engine hum, robot bolts, wave/win jingles",
+    "story_timer_seconds": 420,
+    "theme": "outback 2077 \u2014 Neo-Outback, red dust, gum trees, sunset sky, neon iron armour",
+    "vehicle": {
+      "drive_speed": 0.22,
+      "enter_key": "E",
+      "spot": [
+        14.5,
+        14.5
+      ]
+    },
+    "viewmodel": "Neon Blaster held in two hands, recoil on fire, drop/tilt on reload, muzzle flash",
+    "wanted_levels": 5,
+    "wave_clear_bonus": 50,
+    "multiplayer": "WebRTC peer-to-peer co-op, 2-4 players, room code, shared score, revive a downed teammate, lobby chat; no server, no matchmaking, no ranked play, no voice chat; single-player works offline",
+    "brain_interface": "Simulated BCI (dwell-to-fire 1.2s, focus meter), voice commands, dwell aim, single-switch scanning, Bluetooth/Serial plain-text command hooks \u2014 NO real brain-signal decoder, NO Neuralink, NO mind-reading, NOT a medical device. See BRAIN_INTERFACE.md",
+    "version_186": "Detailed buildings (house/shop/pub/shed/garage with windows, doors, roofs, signs) and cars (ute/sedan/truck/police with wheels, lights, plates); 5 weapons \u2014 Pistol, Shotgun, Semi-Automatic, Machine Gun, LMG \u2014 each with own stats/model/sound, keys 1-5 + Weapon button; slimmer play bottom bar (duplicate Reload pill removed, Settings only on starting screen); simpler starting screen (logo, big START GAME, Season 1 banner, 4 tiles, small profile line)",
+    "version_185": "PlayStation-style dashboard start screen + Ned Kelly logo (original code-drawn helmet), pickups, combo scoring, aiming double damage, rain, smoother movement/aim, FPS counter, working settings, saved best score; all v1.8.4 controls kept"
+  },
+  "google_play": {
+    "package_name": "au.com.garland.nedkelly",
+    "price_usd": 2.99,
+    "status": "not submitted \u2014 preparation only, icons done"
+  },
+  "name": "Ned Kelly: Future Killer \u2014 a Real Open-World Game",
+  "player": {
+    "move_speed": "0.12 with velocity easing (v1.8.5)",
+    "name": "Player 1",
+    "start_x": 2.5,
+    "start_y": 2.5
+  },
+  "price_usd": 19,
+  "version": "1.8.7",
+  "version_187": "Lobby/Ranked/Store/Battle Pass in modern mobile-shooter style only (original Ned Kelly art, no copied branding); Outback Coins earned by playing (10+score/10 per game), Store 8 items + Battle Pass 6 original cards for coins only, no real money, no gambling; Rookie I 1/200 local rank; all v1.8.6 features kept"
+}

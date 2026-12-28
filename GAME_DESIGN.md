@@ -1,4 +1,4 @@
-# Ned Kelly: Future Killer — Game Design (v1.8.4, open-world real game — whole new AI brain + one-screen controls + Season 1 menu + Brain Interface readiness)
+# Ned Kelly: Future Killer — Game Design (v1.8.7, open-world real game — whole new AI brain + one-screen controls + Season 1 menu + Brain Interface readiness)
 
 ## Concept
 
@@ -19,6 +19,24 @@ This is a fictional futuristic reimagining of Ned Kelly in 2077, not history. Th
 
 **Realistic sound effects:** all synthesised in Web Audio, no copyrighted sounds and no audio files — gun fire (noise burst + low thump), reload clicks, footsteps on red dust, vehicle engine hum, robot bolt (descending tone), hit, wave-clear and win jingles, game-over tones.
 
+## v1.8.7 — lobby, ranked, store & battle pass (modern mobile-shooter style, original art only)
+- **Lobby (front page):** player card top-left, Outback Coins top, Ned Kelly soldier with rifle in outback sunset drawn in code, left tiles, right menu Ranked/Multiplayer/Battle Royale/DMZ: Recon/Tournament, LOADOUT, gold GO. **Ranked:** S1 badge, Rookie I 1/200 local, rewards row, DATA DETAILS + GO. **Store:** 8 items for Outback Coins only, featured LMG drawn in code. **Battle Pass:** 6 original Neo-Outback cards for Outback Coins only. No real-money purchases, no gambling, no loot boxes for real money. Coins earned 10 + score/10 per finished game, saved on this device. New screens can scroll; play screen still fixed 100dvh, no scroll.
+
+## v1.8.6 — better buildings & cars, 5 weapons, cleaner front page
+- **Buildings:** 5 types (house, shop, pub, shed, garage) with windows (some lit), doors with a knob + step, pitched or flat corrugated roofs, chimneys on houses, striped awnings on shops/pubs, sign boards (SHOP / PUB / GARAGE), brick/plank/corrugated textures, ground shadows. Drawn in code (`drawBuilding`), original only.
+- **Cars:** 4 traffic types (ute, sedan, truck, police) plus the driveable ute — wheels with hubs, windows, headlights/taillights, bumpers, grilles, number plates, reflections, flashing police light bar. Drawn in code (`drawCar`), original only. Buildings also show as dots on the mini-map.
+- **Weapons (5, Joel's list):** Pistol (12, dmg 1, fast, 700ms reload), Shotgun (6, dmg 3 up close, spread, 1400ms), Semi-Automatic (15, dmg 2, range 11, one shot per pull, 900ms), Machine Gun (30, dmg 1, auto 95ms, 1300ms), LMG (60, dmg 2, auto 110ms, 2600ms reload, slower movement while firing). Each has its own gun model in the viewmodel and its own sound. Switch with keys 1–5 or the Weapon button by the ammo bar; hold FIRE for auto weapons. HUD shows weapon name + ammo.
+- **Bottom bar:** the duplicate Reload pill is gone — Reload is the square button above the diamond (or R). Settings/Configurations is not on the play screen at all; it lives only on the starting screen (top-right Settings button / Settings tile).
+- **Starting screen (simpler):** Ned Kelly logo, big START GAME button, Season 1 banner, 4 tiles (Play, Missions, Multiplayer, Settings), one small profile line (name, best score, Season 1). Brain Interface and How to Play tiles removed; the long About/version text and How-to-win/story text are collapsed behind "tap to expand". All v1.8.5 features kept.
+
+## v1.8.5 — better game, PlayStation-style starting screen, Ned Kelly logo
+
+- **Starting screen (dashboard style, original branding only):** dark background, profile card top-left (NK avatar, player name, best score), time + Settings top-right, original Ned Kelly iron-helmet logo front and centre (drawn in code on a canvas, gold NED KELLY / FUTURE KILLER lettering, 2077 / Neo-Outback / Season 1), then a horizontal row of mixed-size tiles — big featured Play/Start Game, wide Missions, smaller Multiplayer, Brain Interface, Settings, How to Play — each with a code-drawn icon, title and short line. Swipe / arrow buttons / dots / left-right keys move focus; the focused tile grows and glows. Season 1 banner carousel and gold UPDATE NOW (v1.8.5) stay in the featured area. No PlayStation logo, trademark or artwork. Tiles fit on a phone, Start Game is the obvious big button.
+- **Gameplay:** health (+25) and ammo (+6) pickups that respawn, combo scoring (hits within 3s build x1–x2), aiming does double damage, Easy robots 1 hit / Normal 2 / Hard 3, objective line in the HUD (e.g. Tag robots 3/10, Defend 2/5), hitmarker + screen shake on hits, hurt sound + shake on damage.
+- **Look:** rain weather (toggle, streaks + wet overlay), robot shoulder pads + belt, FPS counter in the HUD, dust motes and fog kept.
+- **Feel:** smoother movement (velocity easing) and aim (look-velocity smoothing, sensitivity 50–200%), volume 0–100%, invert-look toggle — all settings actually work and save on this device.
+- **Polish:** pause overlay, grade S/A/B/C on the score screen, best score + history + settings saved in localStorage (this device only, nothing sent anywhere).
+
 ## v1.8.3 — smaller console-style controls (v1.8.2 Jump & Kneel kept)
 
 - **v1.8.4 square Reload (Joel: "put reload as square"):** Reload is a 50px x 50px SQUARE button (□, pink, labelled RELOAD) above the face-button diamond, centred on the diamond's middle column (right:58px, bottom:212px, 8px gap above the diamond) — square corners (6px radius), tap / R / voice "reload" / bciCommand("reload") all work; Pause stays a 44px pill. Thumbstick and 50px diamond unchanged.
@@ -31,7 +49,7 @@ This is a fictional futuristic reimagining of Ned Kelly in 2077, not history. Th
 - **Jump** (Space / A): short 0.6s hop with a sound and a visual hop of the gun; you can still shoot while jumping.
 - **Kneel/Crouch** (C / B, toggle): slower movement (0.06), steadier aim, robot bolts do half damage, HUD shows Stance: Kneeling/Standing.
 - **Reload/Pause** are shoulder-style pills in the bottom bar (44px tall in v1.8.3 — was 52px).
-- Original Garland buttons only — no Xbox/PlayStation logos, trademarks, or exact controller artwork. All controls fixed on-screen, no scroll, play page 100dvh.
+- Original Xgo buttons only — no Xbox/PlayStation logos, trademarks, or exact controller artwork. All controls fixed on-screen, no scroll, play page 100dvh.
 
 ## v1.8.1 — whole new AI, one-screen play, realistic look, Season 1 menu, Brain Interface
 

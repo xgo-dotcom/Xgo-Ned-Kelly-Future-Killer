@@ -1,0 +1,30 @@
+{
+  "background_color": "#c1440e",
+  "description": "Ned Kelly: Future Killer \u2014 a real open-world game in code. Outback theme, 1080p, Neon Blaster held in two hands. 5 story missions, Free Roam, driveable vehicle, GTA 6-style AI, peer-to-peer multiplayer co-op. Original, not Call of Duty, not GTA.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "name": "Ned Kelly: Future Killer",
+  "orientation": "landscape-primary",
+  "short_name": "Ned Kelly",
+  "start_url": "./fps-game.html",
+  "theme_color": "#c1440e"
+}
