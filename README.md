@@ -2,8 +2,8 @@
 
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
 
-**US$19 one-off (web / source files) · v100.0 · Single-file HTML/JS game — whole new AI brain + one-screen controls + Season 1 menu + Brain Interface readiness + crypto coins, levels & daily challenges**
-**Proposed Google Play price: US$2.99 one-off (playable app only)**
+**A$20/month subscription (web / source files) · v100.0 · Single-file HTML/JS game — whole new AI brain + one-screen controls + Season 1 menu + Brain Interface readiness + crypto coins, levels & daily challenges**
+**Proposed Google Play price: US$2.99 subscription (playable app only)**
 
 A real single-player game in code. Robot outlaws roam Neo-Outback City in 2077 and
 shoot light bolts back at you. You are Ned, a futuristic outlaw hero in neon
@@ -96,8 +96,8 @@ See `GOOGLE_PLAY.md`, `APP_STORE_LISTING.md`, `PRIVACY.md` and
 - To put it on Google Play it must be wrapped with Capacitor,
   tested on a real Android phone, and submitted from Joel's own
   US$25 developer account. **Not submitted, not on Google Play yet.**
-- Proposed Google Play price US$2.99 one-off, no subscription,
-  no ads, no in-app purchases. The US$19 price is for the full
+- Proposed Google Play price US$2.99 subscription, subscription only,
+  no ads, no in-app purchases. The A$20/month price is for the full
   editable source files on the web.
 
 ## What it does NOT do
@@ -142,3 +142,12 @@ Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contri
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
