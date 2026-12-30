@@ -261,6 +261,9 @@
   .cod-pass-card .cod-new{background:#00c853;color:#fff;border-radius:4px;padding:2px 8px;font-size:12px;font-weight:bold}
   .cod-pass-card h3{margin:8px 0 4px;font-size:17px}
   @media (max-width:640px){ .cod-grid{grid-template-columns:1fr} .cod-left,.cod-right{flex-direction:row;overflow-x:auto} .cod-menu-btn{flex:0 0 auto;min-width:150px} .cod-rewards{grid-template-columns:repeat(2,1fr)} }
+  #rotateHint{display:none}
+  @media (orientation:portrait) and (max-width:640px){#page-play.active #rotateHint{display:flex;position:absolute;inset:0;z-index:30;background:rgba(10,0,20,.92);color:#ffcd00;align-items:center;justify-content:center;text-align:center;font-size:22px;font-weight:bold;padding:24px}}
+  @media (orientation:landscape){#page-play.active #hud{min-height:20px}#page-play.active #playBar .btn{min-height:36px}}
 </style>
 </head>
 <body>
@@ -557,7 +560,7 @@
       <button class="btn gold" id="wheelBtn" type="button" aria-expanded="false" aria-controls="wheelMenu">&#8943; Menu</button>
     </div>
 
-    <div id="pauseOverlay"><h2>PAUSED</h2><p>Take a break, Ned. Your game is waiting.</p><p>Press Pause / P again to keep playing.</p></div>
+    <div id="rotateHint">Turn your phone sideways for full-screen landscape play</div><div id="pauseOverlay"><h2>PAUSED</h2><p>Take a break, Ned. Your game is waiting.</p><p>Press Pause / P again to keep playing.</p></div>
     <div id="touchActions" aria-label="Console face buttons: Jump, Kneel, Shoot, Aim">
       <button class="face" id="aimTouch" aria-label="Aim"><span class="face-letter">Y</span><span class="face-action">AIM</span></button>
       <button class="face" id="fireTouch" aria-label="Shoot"><span class="face-letter">X</span><span class="face-action">SHOOT</span></button>
