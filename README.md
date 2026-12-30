@@ -2,8 +2,8 @@
 
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
 
-**US$19 one-off (web / source files) · v100.0 · Single-file HTML/JS game — whole new AI brain + one-screen controls + Season 1 menu + Brain Interface readiness + crypto coins, levels & daily challenges**
-**Proposed Google Play price: US$2.99 one-off (playable app only)**
+**A$20/month subscription (web / source files) · v100.0 · Single-file HTML/JS game — whole new AI brain + one-screen controls + Season 1 menu + Brain Interface readiness + crypto coins, levels & daily challenges**
+**Proposed Google Play price: US$2.99 subscription (playable app only)**
 
 A real single-player game in code. Robot outlaws roam Neo-Outback City in 2077 and
 shoot light bolts back at you. You are Ned, a futuristic outlaw hero in neon
@@ -96,8 +96,8 @@ See `GOOGLE_PLAY.md`, `APP_STORE_LISTING.md`, `PRIVACY.md` and
 - To put it on Google Play it must be wrapped with Capacitor,
   tested on a real Android phone, and submitted from Joel's own
   US$25 developer account. **Not submitted, not on Google Play yet.**
-- Proposed Google Play price US$2.99 one-off, no subscription,
-  no ads, no in-app purchases. The US$19 price is for the full
+- Proposed Google Play price US$2.99 subscription, subscription only,
+  no ads, no in-app purchases. The A$20/month price is for the full
   editable source files on the web.
 
 ## What it does NOT do
@@ -142,3 +142,36 @@ Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contri
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+
+## Testing
+
+With Node.js installed, run `node test.js` from this package folder. All checks should pass before any change is merged. Changes are ask-first and pull-request only, and only moelzy merges.
+
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Files (33 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `404.html` · `adaptive-icon-background.png` · `adaptive-icon-foreground.png` · `AI_ENGINE.md` · `android-app` · `APP_STORE_LISTING.md` · `BRAIN_INTERFACE.md` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `config.example.json` · `CONTRIBUTING.md` · `feature-graphic-1024x500.png` · `fps-game.html` · `GAME_DESIGN.md` · `google-play-pack.md` · `GOOGLE_PLAY.md` · `icon-192.png` · `icon-512.png` · `index.html` · `LICENSE` · `manifest.json` · `MULTIPLAYER.md` · `PRIVACY.md` · `README.md` · `SECURITY.md` · `SUPPORT.md` · `test.js`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Ned Kelly: Future Killer uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: No gore, no real weapons, no copied another shooter game or GTA assets, names, maps or characters.
