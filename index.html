@@ -45,28 +45,28 @@
   footer{padding:16px;text-align:center;color:#d0a0ff;font-size:15px}
 
   /* v1.8.1 — PLAY page: one screen, no scroll, controls on-screen */
-  #page-play.active{display:flex;flex-direction:column;position:fixed;inset:0;height:100dvh;z-index:20;background:#0a0014;overflow:hidden;padding:0}
+  #page-play.active{display:flex;flex-direction:column;position:fixed;inset:0;width:100vw;height:100dvh;max-height:100dvh;overscroll-behavior:none;touch-action:none;z-index:20;background:#0a0014;overflow:hidden;padding:0}
   /* Fix (Joel, 13 Dec): slim top HUD — one thin bar, no wall of writing. Only
      Score / Wave / Lives / Crypto show; everything else (Time, Wanted, AI,
      Weapon, Stance, Event, Combo, Level, Streak, Objective, FPS, Focus) hides
      behind the small Stats toggle. The canvas then takes most of the screen. */
-  #page-play.active #hud{order:1;margin:0;border-radius:0;padding:4px 8px;font-size:12px;gap:8px;flex-wrap:nowrap;overflow:hidden;align-items:center;min-height:30px}
+  #page-play.active #hud{order:1;margin:0;border-radius:0;padding:2px 8px;font-size:11px;gap:8px;flex-wrap:nowrap;overflow:hidden;align-items:center;min-height:22px}
   #page-play.active #hud>span{display:none;white-space:nowrap}
   #page-play.active #hud>span:nth-child(2),#page-play.active #hud>span:nth-child(3),#page-play.active #hud>span:nth-child(4),#page-play.active #hud>span:nth-child(17){display:inline}
   #page-play.active #hud.stats-open{flex-wrap:wrap;overflow:visible}
   #page-play.active #hud.stats-open>span{display:inline}
   #page-play.active #hud .crypto-chip{padding:2px 8px;font-size:12px}
   #page-play.active #statsBtn{min-height:24px;min-width:0;padding:2px 8px;font-size:12px;border-radius:6px;background:#3a1a5e;color:#ffcd00;border:1px solid #ffcd00;cursor:pointer;flex:0 0 auto}
-  #page-play.active .barrow{order:2;display:flex;gap:8px;padding:3px 8px;margin:0;align-items:center}
+  #page-play.active .barrow{order:2;display:flex;gap:8px;padding:1px 8px;margin:0;align-items:center}
   #page-play.active .barwrap{min-width:80px;font-size:11px}
   #page-play.active #healthBar,#page-play.active #ammoBar{height:8px;margin-top:2px}
-  #page-play.active #weaponBtn{min-width:0!important;min-height:32px;padding:4px 8px;font-size:12px;flex:0 0 auto}
+  #page-play.active #weaponBtn{min-width:0!important;min-height:26px;padding:2px 8px;font-size:11px;flex:0 0 auto}
   #page-play.active #missionNow{display:none}
   #page-play.active .wrap{order:4;flex:1;min-height:0;margin:0}
   #page-play.active #gameCanvas{width:100%!important;height:100%!important;object-fit:cover;border-radius:0}
   #page-play.active #playBar{order:5;display:flex;gap:6px;padding:4px 6px calc(4px + env(safe-area-inset-bottom,0px));margin:0;background:#1c0a2e}
   #page-play.active #playBar .btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-  #page-play.active #playBar .btn{flex:1;min-width:0;min-height:52px;font-size:15px;font-weight:bold;padding:6px 4px;border-radius:10px}
+  #page-play.active #playBar .btn{flex:1;min-width:0;min-height:40px;font-size:14px;font-weight:bold;padding:4px;border-radius:10px}
   /* Fix (Joel, 13 Dec): extra bottom buttons live in a toggle wheel, not a
      crowded bar. One big "Menu" button opens a wheel with View (now in
      Settings), Aim Assist, Settings, Vehicle, Pause, Restart and Back to
@@ -86,22 +86,22 @@
   #page-play.active .minimap-row{display:contents}
   #page-play.active .minimap-row p{display:none}
   /* Fix (Joel, 13 Dec): minimap SMALL — 64px, top-right corner, compact, not covering the view. */
-  #page-play.active #miniCanvas{position:absolute;top:8px;right:8px;width:64px!important;height:64px!important;opacity:.88;z-index:5}
+  #page-play.active #miniCanvas{position:absolute;top:6px;right:6px;width:44px!important;height:44px!important;opacity:.88;z-index:5}
   /* Fix (Joel, 13 Dec): mission list no longer sits over the gun view. Hidden by default;
      tap the small Missions button (top-left of the canvas) to open it, tap again to close. */
   #page-play.active #missionTracker{display:none;position:absolute;top:48px;left:8px;z-index:7;max-width:min(320px,72%);max-height:55%;overflow-y:auto;font-size:12px;background:rgba(10,0,20,.88);border:1px solid #ffcd00;border-radius:8px;padding:4px}
   #page-play.active #missionTracker.open{display:block}
   #page-play.active #missionTracker li{padding:3px 6px;margin:2px 0;font-size:12px}
-  #page-play.active #missionsBtn{position:absolute;top:8px;left:8px;z-index:8;min-height:36px;padding:4px 10px;font-size:13px;font-weight:bold;background:#1c0a2e;color:#ffcd00;border:2px solid #ffcd00;border-radius:8px;cursor:pointer}
+  #page-play.active #missionsBtn{position:absolute;top:6px;left:6px;z-index:8;min-height:28px;padding:2px 8px;font-size:11px;font-weight:bold;background:#1c0a2e;color:#ffcd00;border:2px solid #ffcd00;border-radius:8px;cursor:pointer}
   #enterVehicleBtn{position:absolute;left:50%;transform:translateX(-50%);bottom:120px;z-index:9;display:none;min-height:52px;padding:12px 22px;font-size:18px;font-weight:bold;background:#ffcd00;color:#1c0a2e;border:3px solid #fff;border-radius:12px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.5)}
   #menuBgCanvas{width:100%;max-width:900px;height:auto;border-radius:12px;display:block;margin:0 auto 10px}
   /* Fix (Joel, 13 Dec): event/message text is a small toast at the TOP of the canvas,
      never in the middle over the gun. It fades out after a few seconds (see showGameMsg). */
   #page-play.active #gameMsg{position:absolute;left:50%;transform:translateX(-50%);top:6px;bottom:auto;z-index:6;max-width:40%;text-align:center;font-size:11px;background:rgba(10,0,20,.75);margin:0;padding:6px 10px;border-radius:8px;pointer-events:none;transition:opacity .6s}
   #page-play.active #gameMsg.toast-hide{opacity:0}
-  #page-play.active #stick{display:block;position:absolute;left:10px;bottom:74px;z-index:6}
-  #page-play.active #touchActions{display:block;position:absolute;right:8px;bottom:74px;width:150px;height:150px;z-index:6;margin:0}
-  #page-play.active #reloadTouch{display:flex;position:absolute;right:58px;bottom:232px;z-index:6}
+  #page-play.active #stick{display:block;position:absolute;left:8px;bottom:50px;z-index:6}
+  #page-play.active #touchActions{display:block;position:absolute;right:6px;bottom:50px;width:114px;height:114px;z-index:6;margin:0}
+  #page-play.active #reloadTouch{display:flex;position:absolute;right:44px;bottom:172px;z-index:6}
   @media (max-width:640px){
     #page-play.active #missionTracker{max-width:52%}
     #page-play.active #miniCanvas{width:56px!important;height:56px!important}
@@ -129,22 +129,22 @@
 
   /* v1.8.3 — console-style touch controls, SMALLER (original Xgo buttons, no Xbox/PlayStation logos) */
   /* Left: virtual thumbstick, 100px outer circle, 48px nub. Right: 4 face buttons in a diamond, 50px each (0.05 scale). */
-  #stick{display:none;position:absolute;left:10px;bottom:54px;width:100px;height:100px;border-radius:50%;background:rgba(20,10,30,.55);border:2px solid rgba(255,205,0,.5);z-index:6;touch-action:none}
-  #stickNub{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5a5a6e,#23232e 70%);border:2px solid #ffcd00;pointer-events:none}
+  #stick{display:none;position:absolute;left:10px;bottom:54px;width:76px;height:76px;border-radius:50%;background:rgba(20,10,30,.55);border:2px solid rgba(255,205,0,.5);z-index:6;touch-action:none}
+  #stickNub{position:absolute;left:50%;top:50%;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5a5a6e,#23232e 70%);border:2px solid #ffcd00;pointer-events:none}
   #touchActions{display:none}
-  #touchActions .face{position:absolute;width:50px;height:50px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;padding:2px;border:2px solid rgba(255,255,255,.35);cursor:pointer}
-  #touchActions .face-letter{font-size:17px;font-weight:bold;line-height:1}
-  #touchActions .face-action{font-size:9px;font-weight:bold;letter-spacing:.5px;line-height:1.2}
-  #aimTouch{left:50px;top:0;background:#ffcd00;color:#111}
-  #fireTouch{left:0;top:50px;background:#1565c0;color:#fff}
-  #kneelTouch{left:100px;top:50px;background:#c62828;color:#fff}
-  #jumpTouch{left:50px;top:100px;background:#2e7d32;color:#fff}
+  #touchActions .face{position:absolute;width:38px;height:38px;touch-action:manipulation;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;padding:2px;border:2px solid rgba(255,255,255,.35);cursor:pointer}
+  #touchActions .face-letter{font-size:13px;font-weight:bold;line-height:1}
+  #touchActions .face-action{font-size:7px;font-weight:bold;letter-spacing:.5px;line-height:1.2}
+  #aimTouch{left:38px;top:0;background:#ffcd00;color:#111}
+  #fireTouch{left:0;top:38px;background:#1565c0;color:#fff}
+  #kneelTouch{left:76px;top:38px;background:#c62828;color:#fff}
+  #jumpTouch{left:38px;top:76px;background:#2e7d32;color:#fff}
   #aimTouch.aiming{background:#00e5a0;color:#111}
   #kneelTouch.kneeling{background:#00e5a0;color:#111}
   /* v1.8.4 — Reload is a SQUARE button (PlayStation-style □), 50px x 50px, above the face-button diamond, centred on the diamond's middle column (right:58px = diamond centre). Pink like the PlayStation square button, labelled RELOAD with the □ symbol. Square corners (6px radius, not a pill, not a circle). */
-  #reloadTouch{display:none;width:50px;height:50px;border-radius:6px;background:#d81b60;color:#fff;border:2px solid rgba(255,255,255,.45);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;padding:2px;touch-action:manipulation}
-  #reloadTouch .reload-symbol{font-size:18px;font-weight:bold;line-height:1}
-  #reloadTouch .reload-label{font-size:8px;font-weight:bold;letter-spacing:.5px;line-height:1.2}
+  #reloadTouch{display:none;width:38px;height:38px;border-radius:6px;background:#d81b60;color:#fff;border:2px solid rgba(255,255,255,.45);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;padding:2px;touch-action:manipulation}
+  #reloadTouch .reload-symbol{font-size:14px;font-weight:bold;line-height:1}
+  #reloadTouch .reload-label{font-size:6px;font-weight:bold;letter-spacing:.5px;line-height:1.2}
   #reloadTouch.reloading{opacity:.55}
   #missionTracker{list-style:none;padding:0;margin:8px 0}
   #missionTracker li{padding:6px 8px;border-radius:8px;background:#2a0a1e;margin:4px 0}
@@ -261,6 +261,9 @@
   .cod-pass-card .cod-new{background:#00c853;color:#fff;border-radius:4px;padding:2px 8px;font-size:12px;font-weight:bold}
   .cod-pass-card h3{margin:8px 0 4px;font-size:17px}
   @media (max-width:640px){ .cod-grid{grid-template-columns:1fr} .cod-left,.cod-right{flex-direction:row;overflow-x:auto} .cod-menu-btn{flex:0 0 auto;min-width:150px} .cod-rewards{grid-template-columns:repeat(2,1fr)} }
+  #rotateHint{display:none}
+  @media (orientation:portrait) and (max-width:640px){#page-play.active #rotateHint{display:flex;position:absolute;inset:0;z-index:30;background:rgba(10,0,20,.92);color:#ffcd00;align-items:center;justify-content:center;text-align:center;font-size:22px;font-weight:bold;padding:24px}}
+  @media (orientation:landscape){#page-play.active #hud{min-height:20px}#page-play.active #playBar .btn{min-height:36px}}
 </style>
 </head>
 <body>
@@ -557,7 +560,7 @@
       <button class="btn gold" id="wheelBtn" type="button" aria-expanded="false" aria-controls="wheelMenu">&#8943; Menu</button>
     </div>
 
-    <div id="pauseOverlay"><h2>PAUSED</h2><p>Take a break, Ned. Your game is waiting.</p><p>Press Pause / P again to keep playing.</p></div>
+    <div id="rotateHint">&#8635;</div><div id="pauseOverlay"><h2>PAUSED</h2><p>Take a break, Ned. Your game is waiting.</p><p>Press Pause / P again to keep playing.</p></div>
     <div id="touchActions" aria-label="Console face buttons: Jump, Kneel, Shoot, Aim">
       <button class="face" id="aimTouch" aria-label="Aim"><span class="face-letter">Y</span><span class="face-action">AIM</span></button>
       <button class="face" id="fireTouch" aria-label="Shoot"><span class="face-letter">X</span><span class="face-action">SHOOT</span></button>
@@ -2617,10 +2620,11 @@
     var mv = state.moveVel ? Math.sqrt(state.moveVel.x*state.moveVel.x + state.moveVel.y*state.moveVel.y) : 0;
     if (mv > 0.01) bob = Math.sin(Date.now()/180) * 6 * s * Math.min(1, mv * 8);
     var kick = (state.recoil || 0) * H * 0.02;
+    var jumpHop = state.jumping ? Math.sin(Math.PI * Math.min(1, (state.jumpT || 0) / 0.6)) * H * 0.14 : 0;
     var cx = W/2, base = H * 0.98 + bob;
     ctx.save();
-    ctx.translate(cx, base - kick);
-    ctx.scale(s, s);
+    ctx.translate(cx, base - kick - jumpHop);
+    ctx.scale(s, s * (state.crouched ? 0.76 : 1));
     // Ground shadow under Ned's boots.
     ctx.fillStyle = "rgba(0,0,0,0.45)"; ctx.beginPath(); ctx.ellipse(0, 44, 115, 18, 0, 0, Math.PI*2); ctx.fill();
     // Long coat (back view): dark, flares to the ground.
@@ -3391,8 +3395,8 @@
     var rvB = $("reviveBtn"); if (rvB) rvB.addEventListener("click", reviveTeammate);
     var ft = $("fireTouch"); if (ft) ft.addEventListener("click", fire);
     var at = $("aimTouch"); if (at) at.addEventListener("click", toggleAim);
-    var jt = $("jumpTouch"); if (jt) jt.addEventListener("click", jump);
-    var kt = $("kneelTouch"); if (kt) kt.addEventListener("click", toggleCrouch);
+    var jt = $("jumpTouch"); if (jt) jt.addEventListener("pointerdown", function(e){ e.preventDefault(); jump(); });
+    var kt = $("kneelTouch"); if (kt) kt.addEventListener("pointerdown", function(e){ e.preventDefault(); toggleCrouch(); });
     var rt = $("reloadTouch"); if (rt) rt.addEventListener("click", reload);
     var mb = $("missionsBtn"); if (mb) mb.addEventListener("click", toggleMissions);
     var sb = $("statsBtn"); if (sb) sb.addEventListener("click", toggleStats);
@@ -3503,8 +3507,6 @@
 </script>
 
 <!-- xgo-new-specs-v1000 -->
-<style>.xgo-rail{position:fixed;left:0;top:0;bottom:0;width:52px;background:#0b1220;border-right:1px solid #1e3a5f;display:flex;flex-direction:column;gap:8px;padding:10px 6px;overflow-y:auto;z-index:9999;box-sizing:border-box}.xgo-rail button{background:#12233d;color:#dbeafe;border:1px solid #2563eb;border-radius:10px;padding:9px 2px;font-size:15px;cursor:pointer}.xgo-rail button:focus{outline:2px solid #38bdf8}body{padding-left:58px!important;box-sizing:border-box}img,video{max-width:100%}@media(max-width:480px){.xgo-rail{width:46px}body{padding-left:52px!important}}</style>
-<nav class="xgo-rail" aria-label="Xgo navigation"><button title="Top" onclick="window.scrollTo({top:0,behavior:'smooth'})">⌂</button><button title="New specifications" onclick="document.getElementById('xgo-specs').scrollIntoView({behavior:'smooth'})">★</button><button title="Honest limits" onclick="document.getElementById('xgo-limits').scrollIntoView({behavior:'smooth'})">ⓘ</button><button title="Bottom" onclick="window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})">↓</button></nav>
 <section id="xgo-specs" style="margin:24px auto;max-width:860px;padding:18px;border:1px solid #2563eb;border-radius:14px;background:#0b1220;color:#e5eefc;font-family:system-ui"><h2>Xgo v1000.0 — New Specifications</h2><p>Phone-first, dark terminal, left icon rail, everything in line. Local/offline-first where relevant: your data stays on your device unless this app clearly links out to an official service.</p><h3 id="xgo-limits">Honest limits</h3><p>Demo/starter tool. It does not claim live tracking, real-money trading, real carriers, audited security, or replacing professional advice. Check important decisions with a qualified professional / official source.</p><p>© Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.</p></section>
 </body>
 </html>
